@@ -1,0 +1,9 @@
+[
+  {
+    "name": "example-public-bug-bounty",
+    "repo": "owner/repository",
+    "ref": "main",
+    "authorized": true,
+    "source": "https://github.com/owner/repository"
+  }
+]
