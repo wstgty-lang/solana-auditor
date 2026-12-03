@@ -19,7 +19,7 @@ export function createGithubClient(token, timeoutMs) {
   return {
     async getRepository(repo, ref = 'HEAD') {
       const metadata = await request(`/repos/${repo}`);
-      if (!metadata.public) throw new Error(`Refusing non-public repository: ${repo}`);
+      if (metadata.private) throw new Error(`Refusing non-public repository: ${repo}`);
       const encodedRef = encodeURIComponent(ref);
       const tree = await request(`/repos/${repo}/git/trees/${encodedRef}?recursive=1`);
       if (tree.truncated) throw new Error(`Repository tree is too large: ${repo}`);

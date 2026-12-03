@@ -1,9 +1,9 @@
 [
   {
-    "name": "example-public-bug-bounty",
-    "repo": "owner/repository",
+    "name": "solana-auditor",
+    "repo": "wstgty-lang/solana-auditor",
     "ref": "main",
     "authorized": true,
-    "source": "https://github.com/owner/repository"
+    "source": "https://github.com/wstgty-lang/solana-auditor"
   }
 ]
